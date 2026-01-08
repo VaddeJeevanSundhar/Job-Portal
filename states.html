@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>State Jobs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <center><header><h3>State Jobs</h3></header></center>
+
+  <div id="jobs-container"></div>
+
+  <script>
+  const stateJobs = [
+    { state: "Andhra Pradesh", logo:"https://img.freepik.com/premium-vector/national-map-andhra-pradesh-andhra-pradesh-map-vector-illustration-vector-andhra-pradesh-map_206619-45.jpg", jobs: ["APPSC Group Exams", "Andhra Pradesh Police", "AP Teachers Recruitment"] },
+    { state: "Arunachal Pradesh", logo:"https://thumbs.dreamstime.com/z/arunachal-pradesh-map-indian-state-illustration-304906170.jpg", jobs: ["APPSC Exams", "Arunachal Police", "State Dept Jobs"] },
+    { state: "Assam", logo:"https://static.vecteezy.com/system/resources/previews/046/538/177/non_2x/assam-state-map-assam-map-along-with-indian-map-vector.jpg", jobs: ["APSC Exams", "Assam Police", "State Govt Jobs"] },
+    { state: "Bihar", logo:"https://www.shutterstock.com/image-vector/bihar-state-map-location-indian-600nw-2390831681.jpg", jobs: ["BPSC Exams", "Bihar Police", "State Govt Jobs"] },
+    { state: "Chhattisgarh", logo:"https://thumbs.dreamstime.com/b/chhattisgarh-map-indian-state-illustration-white-background-304906297.jpg", jobs: ["CGPSC Exams", "Chhattisgarh Police", "State Govt Jobs"] },
+    { state: "Goa", logo:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfz7Ur7Tuvqk5GkBMcGeIA7gFDAxlbA5XbuQ&s.jpg", jobs: ["GPSC Exams", "Goa Police", "State Govt Jobs"] },
+    { state: "Gujarat", logo:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGUlEp2Ju_KEOhV0axFxLVZYNttf0yZsxU3g&s.png", jobs: ["GPSC Exams", "Gujarat Police", "State Dept Jobs"] },
+    { state: "Haryana", logo:"https://www.shutterstock.com/image-vector/haryana-map-location-indian-3d-260nw-2390867795.jpg", jobs: ["HPSC Exams", "Haryana Police", "State Govt Jobs"] },
+    { state: "Himachal Pradesh", logo:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe-95BxAwBUtE9sOmg9jAtgfkMeYvyOoZvvA&s.jpg", jobs: ["HPPSC Exams", "HP Police", "State Dept Jobs"] },
+    { state: "Jharkhand", logo:"https://static.vecteezy.com/system/resources/previews/036/124/890/non_2x/jharkhand-map-location-in-indian-3d-isometric-map-jharkhand-map-illustration-vector.jpg", jobs: ["JPSC Exams", "Jharkhand Police", "State Dept Jobs"] }
+  ];
+
+  const container = document.getElementById("jobs-container");
+
+  stateJobs.forEach(job => {
+    const card = document.createElement("div");
+    card.classList.add("job-card");
+    card.innerHTML = `
+      <img src="${job.logo}" alt="${job.state} Map" width="200"><br>
+      <h3>${job.state}</h3>
+      <ul>
+        ${job.jobs.map(j => `<li>${j}</li>`).join("")}
+      </ul>
+    `;
+    container.appendChild(card);
+  });
+  </script>
+
+  <!-- Footer -->
+  <footer>
+    <a href="index.html">Home</a> | 
+    <a href="#">About Us</a> | 
+    <a href="#">Contact</a> | 
+    <a href="#">Help</a>
+  </footer>
+</body>
+</html>

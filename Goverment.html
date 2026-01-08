@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Government Jobs</title>
+  <link rel="stylesheet" href="styles.css">
+<style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      background: linear-gradient(-45deg, #2478e5, #05a548, #4889e4e2);
+      background-size: 400% 400%;
+      animation: bgMove 30s ease infinite;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: #fff;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      text-align: center;
+      padding: 1rem;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    .option-grid {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      flex: 1;
+      padding: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .option-card {
+      background: #ffffff20;
+      border-radius: 20px;
+      text-align: center;
+      padding: 1.5rem;
+      width: 320px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      transition: transform 0.2s;
+    }
+
+    .option-card:hover {
+      transform: scale(1.05);
+    }
+
+    .option-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+    .option-title {
+      font-size: 1.4rem;
+      margin: 1rem 0;
+      font-weight: bold;
+    }
+
+    .btn {
+      background: #fff;
+      color: #333;
+      border: none;
+      border-radius: 10px;
+      padding: 0.7rem 1.2rem;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 0.5rem;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #ddd;
+    }
+
+    .footer-nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      padding: 1rem;
+    }
+
+    .nav-btn {
+      background: #fff;
+      color: #333;
+      border: none;
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .nav-btn:hover {
+      background: #ddd;
+    }
+  </style>
+</head>
+<body>
+  <header><h2>Government Jobs</h2></header>
+
+   <main class="option-grid" role="main">
+    <!-- CENTRAL JOBS -->
+    <div class="option-card">
+      <img src="https://thumbs.dreamstime.com/b/rashtrapati-bhavan-new-delhi-india-s-president-house-indian-government-ministry-interior-office-145543800.jpg" 
+           alt="Central Jobs - India map (no borders)">
+      <div class="option-title">Central Government Jobs</div>
+      <button class="btn" onclick="location.href='central.html'">Explore Central Jobs</button>
+    </div>
+
+    <!-- STATE JOBS -->
+    <div class="option-card">
+      <img src="https://wallpapercave.com/wp/wp10284527.jpg" 
+           alt="State Jobs - India map with borders">
+      <div class="option-title">State Government Jobs</div>
+      <button class="btn" onclick="location.href='states.html'">Explore State Jobs</button>
+    </div>
+  </main>
+
+  <!-- footer navigation -->
+  <div class="footer-nav" role="navigation" aria-label="Footer navigation">
+    <button class="nav-btn" onclick="goHome()" aria-label="Home">🏠 Home</button>
+    <button class="nav-btn" onclick="goBack()" aria-label="Back">⬅ Back</button>
+  </div>
+
+  <script>
+    // Back: try to go back, otherwise go to index
+    function goBack(){
+      if (history.length > 1) {
+        history.back();
+      } else {
+        window.location.href = 'index.html'; // fallback
+      }
+    }
+    function goHome(){ window.location.href = 'index.html'; }
+  </script>
+</body>
+</html>

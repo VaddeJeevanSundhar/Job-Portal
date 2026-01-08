@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Software Jobs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <center><header><h3>Software Jobs</h3></header></center>
+
+  <div id="jobs-container"></div>
+
+  <script>
+  const jobs = [
+  { role: "Frontend Developer", company: "TechWave Solutions", package: "₹12 LPA", location: "Bengaluru", logo: "https://techwave.net/wp-content/uploads/2021/12/cropped-cropped-cropped-Techwave.png" },
+  { role: "Backend Developer", company: "CodeCraft Labs", package: "₹13 LPA", location: "Hyderabad", logo: "https://d1qgh7vfxb2rk6.cloudfront.net/favicon-icon.png" },
+  { role: "Full Stack Developer", company: "Innovatech", package: "₹15 LPA", location: "Chennai", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoGLNqloq9ED3oa7rj_Tm6LKwQI6DuA68pcQ&s.png" },
+  { role: "Mobile App Developer", company: "Appify Solutions", package: "₹14 LPA", location: "Mumbai", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYknLvZo8CBot0b3mMXni8ikauHrMDVSF9mg&s.png" },
+  { role: "Data Scientist", company: "DataMind AI", package: "₹16 LPA", location: "Bengaluru", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnTgam2-TTHVflg66Vyb0t-88_QoH8xig-SQ&s.png" },
+  { role: "Machine Learning Engineer", company: "MLTech Labs", package: "₹17 LPA", location: "Pune", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJeElwaXklNUEAFRXLr2cwl56ydR7TtpGg8Q&s.png" },
+  { role: "UI/UX Designer", company: "DesignHub", package: "₹10 LPA", location: "Delhi", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6JBkAxO42Nowq6zpeolVAtQF9k0zVZ0Aq5Q&s.png" },
+  { role: "DevOps Engineer", company: "CloudOps", package: "₹15 LPA", location: "Bengaluru", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjoRb4NOu6tctXYtOPJe4XceB4KM7ZVaF2tw&s.png" },
+  { role: "QA Engineer", company: "TestPro", package: "₹11 LPA", location: "Chennai", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeR_rmzaorvOZ0vpT377osTAWwcjexxaWNvA&s.png" },
+  { role: "Software Engineer", company: "CodeWorks", package: "₹12 LPA", location: "Hyderabad", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP-4HpdsRAyBNDm3k5rC4ui5IrOSO_9lKKBg&s.png" }
+];
+
+   
+  const container = document.getElementById("jobs-container");
+
+  jobs.forEach(job => {
+    const card = document.createElement("div");
+    card.classList.add("job-card");
+    card.innerHTML = `
+      <img src="${job.logo}" alt="${job.company} Logo">
+      <h3>${job.company} — ${job.role}</h3>
+      <p><strong>Package:</strong> ${job.package}</p>
+      <p><strong>Location:</strong> ${job.location}</p>
+    `;
+    container.appendChild(card);
+  });
+  </script>
+
+  <footer>
+    <a href="index.html">Home</a> | 
+    <a href="#">About Us</a> | 
+    <a href="#">Contact</a> | 
+    <a href="#">Help</a>
+  </footer>
+</body>
+</html>

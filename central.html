@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Central Government Jobs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <!-- Page Header -->
+  <center><header><h3>Central Jobs</h3></header></center>
+
+  <!-- Jobs Grid -->
+  <div id="jobs-container"></div>
+
+  <script>
+  const jobs = [
+    { role: "IAS Officer", department: "UPSC", package: "₹1.5 LPM", location: "Pan India", logo: "https://dhurina.net/en/wp-content/uploads/2024/07/desktop-wallpaper-upsc-logo-upsc.jpg" },
+    { role: "IFS Officer", department: "Forest Services", package: "₹1.4 LPM", location: "Pan India", logo: "https://img.studydekho.com/uploads/c/2021/12/13836-c-ifs.jpg" },
+    { role: "IRS Officer", department: "Income Tax", package: "₹1.3 LPM", location: "Pan India", logo: "https://static.theprint.in/wp-content/uploads/2023/08/ANI-20230827074826.jpg" },
+    { role: "Railway Engineer", department: "Indian Railways", package: "₹1.2 LPM", location: "Pan India", logo: "https://thumbs.dreamstime.com/z/logo-icon-vector-logos-icons-set-social-media-flat-banner-vectors-svg-eps-jpg-jpeg-paper-texture-glossy-emblem-wallpaper-210441921.jpg" },
+    { role: "SSC CGL Officer", department: "SSC", package: "₹60K/month", location: "Pan India", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTRMfx_v5JIU9mqe3rag4JqEGEpEq0nDtfqw&s.png" },
+    { role: "DRDO Scientist", department: "DRDO", package: "₹90K/month", location: "Pan India", logo: "https://upload.wikimedia.org/wikipedia/mai/3/3e/DRDO-logo.png" },
+    { role: "ISRO Engineer", department: "ISRO", package: "₹85K/month", location: "Pan India", logo: "https://ih1.redbubble.net/image.415418858.2396/fposter,small,wall_texture,product,750x1000.u1.jpg" },
+    { role: "Defense Officer", department: "Indian Army", package: "₹1.1 LPM", location: "Pan India", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-IP0EIQexehP6sq9Jj7mFpr-CdovV0ZMSWQ&s.png" },
+    { role: "Naval Officer", department: "Indian Navy", package: "₹1.1 LPM", location: "Visakhapatnam", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5yyP7Zch3-Ql6knmDZKQxKPfiHSNq5uiJjw&s.png" },
+    { role: "Air Force Pilot", department: "IAF", package: "₹1.2 LPM", location: "Pan India", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Lmm5XNHqgT6monWqePsoTzprT4UKVxIARQ&s.png" },
+    { role: "CBI Officer", department: "CBI", package: "₹80K/month", location: "Pan India", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDwTdwXGG_wGs8D0Gyn6MEgMBxcOsWgNVzfw&s.png" },
+    { role: "IB Officer", department: "Intelligence Bureau", package: "₹75K/month", location: "Pan India", logo: "https://www.godigit.com/content/dam/godigit/directportal/en/intelligence-bureau-india.jpg" },
+   
+  ];
+
+  const container = document.getElementById("jobs-container");
+
+  jobs.forEach(job => {
+    const card = document.createElement("div");
+    card.classList.add("job-card");
+    card.innerHTML = `
+      <img src="${job.logo}" alt="${job.department} Logo">
+      <h3>${job.department} — ${job.role}</h3>
+      <p><strong>Package:</strong> ${job.package}</p>
+      <p><strong>Typical Locations:</strong> ${job.location}</p>
+    `;
+    container.appendChild(card);
+  });
+  </script>
+
+  <!-- Footer -->
+  <footer>
+    <a href="index.html">Home</a> | 
+    <a href="#">About Us</a> | 
+    <a href="#">Contact</a> | 
+    <a href="#">Help</a>
+  </footer>
+</body>
+</html>
